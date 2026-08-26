@@ -1,0 +1,17 @@
+{
+  "mcpServers": {
+    "book-store": {
+      "command": "java",
+      "args": [
+        "-jar",
+        "ABSOLUTE_PATH_TO_PROJECT/build/libs/IT213_Session12_LT-0.0.1-SNAPSHOT.jar",
+        "--spring.profiles.active=mcp-server"
+      ],
+      "env": {
+        "DB_URL": "jdbc:mysql://localhost:3306/book_store?useSSL=false&allowPublicKeyRetrieval=true&serverTimezone=Asia/Ho_Chi_Minh",
+        "DB_USERNAME": "bookapp",
+        "DB_PASSWORD": "bookpass"
+      }
+    }
+  }
+}
